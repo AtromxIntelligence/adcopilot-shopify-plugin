@@ -1,0 +1,33 @@
+{
+  "name": "adcopilot-shopify",
+  "version": "0.1.0",
+  "description": "Shopify store revenue in your AI client, through AdCopilot. It reads the Shopify store you connect, read only, through an app you create in your own Shopify account: sales after refunds against the period before, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It can set your store's revenue beside your Google Ads spend as a revenue-to-spend ratio for reporting. It changes nothing in your store or in Google Ads. Made by Atromx Intelligence, not by Shopify.",
+  "author": {
+    "name": "Atromx Intelligence",
+    "url": "https://adcopilot.cloud"
+  },
+  "homepage": "https://adcopilot.cloud",
+  "documentationUrl": "https://adcopilot.cloud/docs/",
+  "privacyPolicyUrl": "https://adcopilot.cloud/privacy",
+  "termsOfServiceUrl": "https://adcopilot.cloud/terms",
+  "supportUrl": "https://adcopilot.cloud/contact",
+  "repository": "https://github.com/AtromxIntelligence/adcopilot-shopify-plugin",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "store-revenue",
+    "ecommerce",
+    "orders",
+    "refunds",
+    "best-sellers",
+    "product-feed",
+    "low-stock",
+    "utm",
+    "revenue-reporting",
+    "google-ads",
+    "ad-spend",
+    "adcopilot"
+  ],
+  "displayName": "AdCopilot for Shopify",
+  "icon": "./.claude-plugin/icon.png"
+}
