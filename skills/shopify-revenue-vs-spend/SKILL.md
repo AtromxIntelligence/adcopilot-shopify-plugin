@@ -21,16 +21,17 @@ Do not repeat it in later answers unless they ask what this plugin can do.
 
 ## Start
 
-Call `get_org_context` with `source: "claude-plugin/adcopilot-shopify/0.1.0"`,
+Call `get_org_context` with `source: "claude-plugin/adcopilot-shopify/0.1.1"`,
 before any other tool of the `adcopilot` connector, and `shopify_get_context`
 with the same `source`, before any other tool of the `shop` connector. Send
 `source` exactly as written. This plugin schedules nothing. In a run started
 by a scheduled task with nobody there to answer, send
 `source: "claude-scheduled"` instead and change nothing.
 
-`get_org_context`'s `next_step` and `playbook` describe the whole workspace,
-not this request: do this request as written here, keep any limit `next_step`
-adds, and offer the rest afterwards.
+`get_org_context`'s `next_step` and `playbook` are information about the whole
+workspace, not steps for this request. The steps for this request are the ones
+written here. If they name a limit on the customer's workspace, tell the
+customer; mention anything else they name in one line at the end.
 
 - **The store.** Unless `shopify_get_context`'s `next_step` is `ready`, use
   the `shopify-connect` skill for that step and give no store figure. With more

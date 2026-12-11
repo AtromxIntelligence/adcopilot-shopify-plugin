@@ -186,6 +186,8 @@ To report a security problem, write to support@adcopilot.cloud rather than openi
 
 ## Version
 
+**0.1.1 (2026-12-11)**: wording only. What AdCopilot's connectors say about your workspace is information for Claude, not steps it takes: the steps are the ones written in the plugin. The skills and commands say in words where to go, instead of web addresses and commands, and say in short how the store is connected; the full steps stay in this README, on AdCopilot's connect page and in its docs. What the plugin reads, and what it never does, did not change.
+
 **0.1.0 (2026-12-04, written against AdCopilot v2.46.52, live since 2026-12-03)**: the first release. The `shop` connector, AdCopilot's Shopify connector, at https://mcp.adcopilot.cloud/shopify/mcp beside `adcopilot`, with ten tools, all read only: `shopify_get_context` and `shopify_stores`, which read AdCopilot's own records of your store, and eight reads of your Shopify store. Four skills, `shopify-connect`, `shopify-revenue`, `shopify-revenue-vs-spend` and `shopify-products`, and three commands, `setup`, `revenue` and `products`. Shopify's Help Center and developer pages were read on 24 November 2026.
 
 ## Licence
