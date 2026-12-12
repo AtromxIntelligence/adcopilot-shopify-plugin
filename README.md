@@ -56,8 +56,10 @@ owner can add in Shopify. Every answer says which dates its figures cover.
 The plugin is free (MIT). The AdCopilot connector and the Shopify connector
 are hosted services.
 
-Reading a Shopify store is not part of the Free plan. The Shopify connector's
-own answer says what your workspace's plan includes.
+Reading a Shopify store is not part of the Free plan. On Free, the workspace
+owner can try it free for 5 days, once, where its page or the Billing page
+offers one. The Shopify connector's own answer says what your workspace's plan
+includes.
 
 ## Install
 
@@ -141,7 +143,7 @@ from Google Ads is Google's.
 
 ## Data
 
-The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads and, on your yes, writes your Google products through Google's APIs with your Google sign-in.
+The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads and, when you ask, writes your Google products through Google's APIs with your Google sign-in. AdCopilot proposes each change first. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, set the run mode to Allowlist and keep them off the allowlist (Cursor's cloud agents never ask).
 
 The Shopify connector at mcp.adcopilot.cloud/shopify/mcp reads your
 store, read only, live, each time you or your AI assistant ask, tasks you

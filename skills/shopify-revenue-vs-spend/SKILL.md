@@ -105,8 +105,8 @@ Do not read anything else for this answer.
 This skill changes nothing, anywhere: it calls only tools that read, it
 deletes nothing, and it proposes no change in Google Ads or in the store. If
 the customer wants to act on the ratio, say what the figures show, and leave
-any change to the customer or to another skill, where every change is proposed
-first and made only after the customer's explicit yes.
+any change to the customer or to another skill, where AdCopilot proposes each
+change first.
 
 ## What this cannot see
 
