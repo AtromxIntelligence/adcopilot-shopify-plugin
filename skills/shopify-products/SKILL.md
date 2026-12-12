@@ -40,10 +40,9 @@ Each read asks the store. Read only what the question needs.
 - **Low stock:** `shopify_low_stock`, with `threshold` set to the number of
   units the customer names (5 by default). It lists the active products that
   track stock with a variant at or under that number, lowest first. It needs
-  read access to stock levels (Shopify's `read_inventory`). When the read is
-  refused for that reason, show its sentence as sent, and say that the store
-  owner adds that access in Shopify, as AdCopilot's connect page and docs
-  describe.
+  read access to stock levels. When the read is refused for that reason, show
+  its sentence as sent, and say that the store owner adds that access in
+  Shopify, as AdCopilot's connect page and docs describe.
 
 ## How to report it
 

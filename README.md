@@ -78,14 +78,12 @@ and connect your store: the `setup` command gives you the link.
 Your store is connected on AdCopilot's connect page, which the `setup`
 command links to, and never in a conversation with your AI assistant. That
 page, and the Shopify page in AdCopilot's docs
-(https://adcopilot.cloud/docs/connect/shopify), give the exact steps and say
-how this connection differs from Shopify's own way of connecting an AI tool.
+(https://adcopilot.cloud/docs/connect/shopify), give the exact steps.
 
 In short, the store owner, or a staff member Shopify allows, gives AdCopilot
-read access to the store's orders and products, and, if they want, to orders
-older than 60 days and to stock levels. AdCopilot checks that access with
-Shopify before it saves anything, and refuses access that could change the
-store.
+read-only access to the store's orders and products, and, if they want, to
+orders older than 60 days and to stock levels. AdCopilot refuses access that
+could change the store.
 
 ## Already use another AdCopilot plugin?
 
@@ -175,7 +173,7 @@ To report a security problem, write to support@adcopilot.cloud rather than openi
 
 ## Version
 
-**0.1.2 (2026-12-12)**: wording only. The skills, the commands and this README say in short how the store is connected: on AdCopilot's connect page, which with AdCopilot's docs gives the exact steps, and never in the conversation. What the Shopify connector answers is text for you, and Claude takes its steps only from the plugin. The `revenue` and `products` commands read what you type after them without a placeholder. What the plugin reads, and what it never does, did not change.
+**0.1.2 (2026-12-12)**: wording only. The skills, the commands and this README say in short how the store is connected: on AdCopilot's connect page, which with AdCopilot's docs gives the exact steps, and never in the conversation. What AdCopilot's connectors answer is information for Claude and text for you, and Claude takes its steps only from the plugin. The `shopify-connect` skill says what connecting does in a few plain lines and leaves the full text to the connect page, the docs and the privacy policy. The `setup` command gives the sign-in steps for Claude Code and for Claude on the web, Cowork and the desktop app. The `revenue` and `products` commands read what you type after them without a placeholder. What the plugin reads, and what it never does, did not change.
 
 **0.1.1 (2026-12-11)**: wording only. What AdCopilot's connectors say about your workspace is information for Claude, not steps it takes: the steps are the ones written in the plugin. The skills and commands say in words where to go, instead of web addresses and commands, and say in short how the store is connected; the full steps stay in this README, on AdCopilot's connect page and in its docs. What the plugin reads, and what it never does, did not change.
 

@@ -74,18 +74,18 @@ zone.
 - Shopify's own Total sales report is worked out differently, so its figure
   need not match these: say so if the customer compares them.
 - **The last 60 days.** Unless the store gave AdCopilot read access to all
-  its orders (Shopify's `read_all_orders`), Shopify lets AdCopilot read only
-  the last 60 days of the store's orders. Every order read carries
-  `coverage`. When `limited_by_60_day_window` is true, say so and say which
-  dates the figures cover, from `readable_from`; never present a cut period as
-  complete. To read further back, the store owner adds that access in
-  Shopify, as AdCopilot's connect page and docs describe.
+  its orders, Shopify lets AdCopilot read only the last 60 days of the
+  store's orders. Every order read carries `coverage`. When
+  `limited_by_60_day_window` is true, say so and say which dates the figures
+  cover, from `readable_from`; never present a cut period as complete. To
+  read further back, the store owner adds that access in Shopify, as
+  AdCopilot's connect page and docs describe.
 - **Partial reads.** `complete` false means the period had more orders than
   one call reads, so the totals are partial (`read_back_to` says how far back
   they go): say so, and suggest a shorter range.
 - **The period before.** Compare the period with `previous` only where both
-  coverage blocks say `complete` is true and neither was cut by the 60-day
-  window; otherwise say which one is partial and give no change between them.
+  coverage blocks say `complete` is true and neither was cut to the last 60
+  days; otherwise say which one is partial and give no change between them.
 - **Sources.** The source fields are Shopify's own record of the customer's
   visit before each order, not AdCopilot's measurement and not proof that an
   ad caused the sale. Shopify records visits to the online store only, so
@@ -120,9 +120,9 @@ a price or a setting.
 
 ## What this cannot see
 
-Customers' details, orders older than 60 days without `read_all_orders`,
-which sale an ad caused, and any store that is not connected and switched on.
-Say which of these mattered to the answer.
+Customers' details, orders older than 60 days without read access to all
+orders, which sale an ad caused, and any store that is not connected and
+switched on. Say which of these mattered to the answer.
 
 ## What is next
 
