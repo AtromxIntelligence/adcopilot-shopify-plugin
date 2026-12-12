@@ -21,7 +21,7 @@ Do not repeat it in later answers unless they ask what this plugin can do.
 ## Start
 
 Call `shopify_get_context` first, with
-`source: "claude-plugin/adcopilot-shopify/0.1.1"`. Send `source` exactly as
+`source: "claude-plugin/adcopilot-shopify/0.1.2"`. Send `source` exactly as
 written. This plugin schedules nothing. In a run started by a scheduled task
 with nobody there to answer, send `source: "claude-scheduled"` instead and
 change nothing. Unless its `next_step` is `ready`, use the `shopify-connect`
@@ -40,10 +40,10 @@ Each read asks the store. Read only what the question needs.
 - **Low stock:** `shopify_low_stock`, with `threshold` set to the number of
   units the customer names (5 by default). It lists the active products that
   track stock with a variant at or under that number, lowest first. It needs
-  the `read_inventory` scope on the customer's app. When the read is refused
-  for that reason, pass on its sentence and say that the customer adds
-  `read_inventory` to a new version of their app, releases it and approves it
-  on the store.
+  read access to stock levels (Shopify's `read_inventory`). When the read is
+  refused for that reason, show its sentence as sent, and say that the store
+  owner adds that access in Shopify, as AdCopilot's connect page and docs
+  describe.
 
 ## How to report it
 

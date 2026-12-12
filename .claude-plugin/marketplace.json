@@ -9,7 +9,7 @@
     {
       "name": "adcopilot-shopify",
       "source": "./",
-      "description": "Reads the Shopify store you connect through an app you create in your own Shopify account, read only: sales after refunds, revenue per day, refunds, recent orders with the visit Shopify recorded, revenue by that source, best-selling products, product checks for Shopping ads and low stock, and sets store revenue beside Google Ads spend for reporting. It changes nothing in your store.",
+      "description": "Reads the Shopify store you connect, read only: sales after refunds, revenue per day, refunds, recent orders with the visit Shopify recorded, revenue by that source, best-selling products, product checks for Shopping ads and low stock, and sets store revenue beside Google Ads spend for reporting. It changes nothing in your store.",
       "category": "Marketing"
     }
   ]
