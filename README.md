@@ -3,9 +3,9 @@
 Your Shopify store's revenue in your AI client, through AdCopilot. It reads the
 Shopify store you connect, read only. This plugin gives Claude the steps to
 read that store and to set its revenue beside your Google Ads spend as a
-revenue-to-spend ratio for reporting. It works through two connectors: the
-AdCopilot connector, which reaches your Google products, and the Shopify
-connector (`shop`), which reads your store.
+revenue-to-spend ratio for reporting. It works through the Shopify connector
+(`shop`), which reads your store, and, only if you also use Google Ads, the
+AdCopilot connector (`adcopilot`), which reaches your Google products.
 
 Made by Atromx Intelligence (https://adcopilot.cloud). Shopify is a trademark of Shopify Inc. AdCopilot is not affiliated with or endorsed by Shopify. Not related to other products named AdCopilot.
 
@@ -65,15 +65,18 @@ includes.
 
 **Claude on the web, Cowork and the desktop app.** Open Customize, then
 Plugins, search for AdCopilot for Shopify, and Add it. Then open the plugin's
-Connectors tab, Connect `adcopilot` and `shop`, and sign in to each.
+Connectors tab, Connect `shop` and sign in. Connect `adcopilot` and sign in
+too only if you also use Google Ads.
 
 **Claude Code.** Run `/plugin marketplace add AtromxIntelligence/adcopilot-shopify-plugin`,
 then `/plugin install adcopilot-shopify@adcopilot-shopify-plugin`, then
-`/mcp` to sign in to `adcopilot` and to `shop`, which Claude Code shows as
-`plugin:adcopilot-shopify:shop`.
+`/mcp` to sign in to `shop`, which Claude Code shows as
+`plugin:adcopilot-shopify:shop`. Sign in to `adcopilot` there too only if you
+also use Google Ads.
 
-**Then, once,** connect Google Ads in AdCopilot at https://app.adcopilot.cloud,
-and connect your store: the `setup` command gives you the link.
+**Then, once,** connect your store: the `setup` command gives you the link.
+Only if you also use Google Ads, connect it in AdCopilot at
+https://app.adcopilot.cloud.
 
 ## Connect your store
 
@@ -99,7 +102,8 @@ belongs to this plugin and has its own sign-in.
 
 ## What you get
 
-Three commands. `setup` checks both sign-ins and says what is connected,
+Three commands. `setup` checks the `shop` sign-in, and the `adcopilot` one if
+you also use Google Ads, and says what is connected,
 `revenue` follows the `shopify-revenue` skill, and `products` follows the
 `shopify-products` skill. In Claude Code they are named `/adcopilot-shopify:setup`,
 `/adcopilot-shopify:revenue` and `/adcopilot-shopify:products`.
