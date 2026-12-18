@@ -23,7 +23,7 @@ Do not repeat it in later answers unless they ask what this plugin can do.
 ## Start
 
 Call `shopify_get_context` first, before any other tool of the `shop`
-connector, with `source: "claude-plugin/adcopilot-shopify/0.1.2"`. Send `source`
+connector, with `source: "claude-plugin/adcopilot-shopify/0.1.3"`. Send `source`
 exactly as written. This plugin schedules nothing. In a run started by a
 scheduled task with nobody there to answer, send `source: "claude-scheduled"`
 instead and change nothing. It reads AdCopilot's own records, never the store,

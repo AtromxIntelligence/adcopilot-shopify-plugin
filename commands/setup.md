@@ -12,7 +12,7 @@ Shopify connector, which reads your store, and `adcopilot` for Google Ads,
 needed only if you also use Google Ads.
 
 Then call `shopify_get_context` with
-`source: "claude-plugin/adcopilot-shopify/0.1.2"`, before any other tool of the
+`source: "claude-plugin/adcopilot-shopify/0.1.3"`, before any other tool of the
 `shop` connector, and `get_org_context` with the same `source`, before any
 other tool of the `adcopilot` connector. Send `source` exactly as written. This
 plugin schedules nothing. In a run started by a scheduled task with nobody

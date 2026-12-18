@@ -179,6 +179,8 @@ To report a security problem, write to support@adcopilot.cloud rather than openi
 
 ## Version
 
+**0.1.3 (2026-12-18)**: wording only. Sign in to `shop` first: this README, the `setup` command and the skills put the store's connector first, and the `adcopilot` sign-in only if you also use Google Ads. The Google Ads and Shopping reads say they need that sign-in, and a newly connected store switches on by itself when the plan has room. The older approval wording is gone. What the connectors do is unchanged.
+
 **0.1.2 (2026-12-12)**: wording only. The skills, the commands and this README say in short how the store is connected: on AdCopilot's connect page, which with AdCopilot's docs gives the exact steps, and never in the conversation. What AdCopilot's connectors answer is information for Claude and text for you, and Claude takes its steps only from the plugin. The `shopify-connect` skill says what connecting does in a few plain lines and leaves the full text to the connect page, the docs and the privacy policy. The `setup` command gives the sign-in steps for Claude Code and for Claude on the web, Cowork and the desktop app. The `revenue` and `products` commands read what you type after them without a placeholder. What the plugin reads, and what it never does, did not change.
 
 **0.1.1 (2026-12-11)**: wording only. What AdCopilot's connectors say about your workspace is information for Claude, not steps it takes: the steps are the ones written in the plugin. The skills and commands say in words where to go, instead of web addresses and commands, and say in short how the store is connected; the full steps stay in this README, on AdCopilot's connect page and in its docs. What the plugin reads, and what it never does, did not change.
