@@ -1,7 +1,7 @@
 # AdCopilot for Shopify
 
 Your Shopify store's revenue in your AI client, through AdCopilot. It reads the
-Shopify store you connect, read only. This plugin gives Claude the steps to
+Shopify store you connect and changes nothing in it. This plugin gives Claude the steps to
 read that store and to set its revenue beside your Google Ads spend as a
 revenue-to-spend ratio for reporting. It works through the Shopify connector
 (`shop`), which reads your store, and, only if you also use Google Ads, the
@@ -38,7 +38,7 @@ Made by Atromx Intelligence (https://adcopilot.cloud). Shopify is a trademark of
 
 Every skill and command opens with this, once:
 
-> Today this plugin reads the Shopify store you connect to AdCopilot, read only: sales after refunds, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It sets your store's revenue beside your Google Ads spend only as a revenue-to-spend ratio for reporting. It changes nothing in your store or in Google Ads.
+> Today this plugin reads the Shopify store you connect to AdCopilot: sales after refunds, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It sets your store's revenue beside your Google Ads spend only as a revenue-to-spend ratio for reporting. It changes nothing in your store. Its skills only read; the AdCopilot connector it brings for Google Ads can also make changes in your Google products when you ask, and AdCopilot proposes each change first.
 
 The Shopify connector never asks Shopify for a customer's name, email
 address, phone number or postal address. Amounts are the store's own, in its
@@ -140,8 +140,9 @@ from Google Ads is Google's.
 - Add store figures to Google figures, convert currencies, or call the ratio
   attribution or a return on the ads. It never says an ad caused a sale.
 - Save store figures in AdCopilot, or pass them to another AdCopilot tool.
-- Change anything in Google Ads, or delete anything: its skills and commands
-  only read.
+- Change anything in Google Ads, or delete anything, from its own skills and
+  commands: they only read. The AdCopilot connector it brings can make changes
+  in your Google products when you ask, each proposed first (see Data).
 - Read orders older than 60 days unless the store gave AdCopilot read access
   to all orders.
 
@@ -178,6 +179,8 @@ or write to support@adcopilot.cloud.
 To report a security problem, write to support@adcopilot.cloud rather than opening a public issue.
 
 ## Version
+
+**0.1.4 (2026-12-21)**: wording only. The listing, this README, the `setup` command and the skills say exactly what can change: the Shopify connector only reads your store, and the AdCopilot connector the plugin also brings can make changes in your Google products when you ask, each proposed first. The skills and commands still only read. What the connectors do is unchanged.
 
 **0.1.3 (2026-12-18)**: wording only. Sign in to `shop` first: this README, the `setup` command and the skills put the store's connector first, and the `adcopilot` sign-in only if you also use Google Ads. The Google Ads and Shopping reads say they need that sign-in, and a newly connected store switches on by itself when the plan has room. The older approval wording is gone. What the connectors do is unchanged.
 

@@ -1,6 +1,6 @@
 {
   "name": "adcopilot-shopify-plugin",
-  "description": "AdCopilot for Shopify: your Shopify store's sales, refunds, recorded order sources, best sellers, product checks and low stock, read only, beside your Google Ads spend for reporting. Made by Atromx Intelligence, not by Shopify.",
+  "description": "AdCopilot for Shopify: your Shopify store's sales, refunds, recorded order sources, best sellers, product checks and low stock, beside your Google Ads spend for reporting. It changes nothing in your store; AdCopilot's Google connector, which it also brings, can make changes in Google Ads when you ask, each proposed first. Made by Atromx Intelligence, not by Shopify.",
   "owner": {
     "name": "Atromx Intelligence",
     "url": "https://adcopilot.cloud"
@@ -9,7 +9,7 @@
     {
       "name": "adcopilot-shopify",
       "source": "./",
-      "description": "Reads the Shopify store you connect, read only: sales after refunds, revenue per day, refunds, recent orders with the visit Shopify recorded, revenue by that source, best-selling products, product checks for Shopping ads and low stock, and sets store revenue beside Google Ads spend for reporting. It changes nothing in your store.",
+      "description": "Reads the Shopify store you connect: sales after refunds, revenue per day, refunds, recent orders with the visit Shopify recorded, revenue by that source, best-selling products, product checks for Shopping ads and low stock, and sets store revenue beside Google Ads spend for reporting. It changes nothing in your store. The AdCopilot connector it also brings can make changes in your Google products when you ask, each proposed first.",
       "category": "Marketing"
     }
   ]
