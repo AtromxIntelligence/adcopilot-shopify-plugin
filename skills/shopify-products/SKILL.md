@@ -14,14 +14,14 @@ entry), read only, from the customer's own Shopify store.
 In your first answer in this conversation, say this once, as written, before
 anything else:
 
-> Today this plugin reads the Shopify store you connect to AdCopilot, read only: sales after refunds, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It sets your store's revenue beside your Google Ads spend only as a revenue-to-spend ratio for reporting. It changes nothing in your store or in Google Ads.
+> Today this plugin reads the Shopify store you connect to AdCopilot: sales after refunds, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It sets your store's revenue beside your Google Ads spend only as a revenue-to-spend ratio for reporting. It changes nothing in your store. Its skills only read; the AdCopilot connector it brings for Google Ads can also make changes in your Google products when you ask, and AdCopilot proposes each change first.
 
 Do not repeat it in later answers unless they ask what this plugin can do.
 
 ## Start
 
 Call `shopify_get_context` first, with
-`source: "claude-plugin/adcopilot-shopify/0.1.3"`. Send `source` exactly as
+`source: "claude-plugin/adcopilot-shopify/0.1.4"`. Send `source` exactly as
 written. This plugin schedules nothing. In a run started by a scheduled task
 with nobody there to answer, send `source: "claude-scheduled"` instead and
 change nothing. Unless its `next_step` is `ready`, use the `shopify-connect`
