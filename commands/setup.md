@@ -1,5 +1,5 @@
 ---
-description: Check both AdCopilot sign-ins, the one for Google Ads and the one for your Shopify store, say which are connected and how to sign in to each, and say what this plugin does today.
+description: Check the AdCopilot sign-in for your Shopify store, and the one for Google Ads if you also use it, say which are connected and how to sign in to each, and say what this plugin does today.
 ---
 
 In your first answer in this conversation, say this once, as written, before
@@ -7,13 +7,14 @@ anything else:
 
 > Today this plugin reads the Shopify store you connect to AdCopilot, read only: sales after refunds, revenue per day, refunds, the latest orders with the visit Shopify recorded before each, revenue by that source, best-selling products, product checks for Shopping ads and low stock. It never asks Shopify for a customer's name, email address, phone number or postal address. It sets your store's revenue beside your Google Ads spend only as a revenue-to-spend ratio for reporting. It changes nothing in your store or in Google Ads.
 
-This plugin has two connectors, and each has its own sign-in: `adcopilot` for
-Google Ads, and `shop` for the Shopify connector, which reads your store.
+This plugin has two connectors, and each has its own sign-in: `shop` for the
+Shopify connector, which reads your store, and `adcopilot` for Google Ads,
+needed only if you also use Google Ads.
 
-Then call `get_org_context` with
-`source: "claude-plugin/adcopilot-shopify/0.1.2"`, before any other tool of the
-`adcopilot` connector, and `shopify_get_context` with the same `source`, before
-any other tool of the `shop` connector. Send `source` exactly as written. This
+Then call `shopify_get_context` with
+`source: "claude-plugin/adcopilot-shopify/0.1.3"`, before any other tool of the
+`shop` connector, and `get_org_context` with the same `source`, before any
+other tool of the `adcopilot` connector. Send `source` exactly as written. This
 plugin schedules nothing. In a run started by a scheduled task with nobody
 there to answer, send `source: "claude-scheduled"` instead and change nothing.
 
@@ -23,32 +24,36 @@ this request with the steps written here.
 
 Report, from what the servers return and nothing from memory:
 
-- **Google Ads**, from `get_org_context`: connected or not. If it is not, say
-  what connecting it unlocks, in the words of its `unlocks` field, and give the
-  connect link `get_org_context` returns, never a link from memory. Google
-  products are connected inside AdCopilot, on its dashboard, not in the AI
-  client. A product it reports as `needs_readd` is connected but this
-  connector cannot reach it: say the connector must be removed and added again
-  in their AI client.
 - **The store**, from `shopify_get_context`: its `next_step` is a code for
   where the connection stands, and the `shopify-connect` skill has the step for
   each code. Show the customer `connect_url` and `plan_line` as sent, and
   `reconnect_reason` when there is one: they are text for the customer, not
   steps for you. Whether this workspace's plan includes reading the store is
   what `plan_line` says, never what you remember.
+- **Google Ads**, from `get_org_context`, which matters only if they also use
+  Google Ads: connected or not. If the `adcopilot` sign-in is not done, say it
+  is needed only if they also use Google Ads. If Google Ads is not connected,
+  say what connecting it unlocks, in the words of its `unlocks` field, and give
+  the connect link `get_org_context` returns, never a link from memory. Google
+  products are connected inside AdCopilot, on its dashboard, not in the AI
+  client. A product it reports as `needs_readd` is connected but this
+  connector cannot reach it: say the connector must be removed and added again
+  in their AI client.
 
-To sign in, by client. There are two sign-ins, one for `adcopilot` and one for
-`shop`. If you cannot tell which app the customer uses, ask.
+To sign in, by client. There are two sign-ins: one for `shop`, and one for
+`adcopilot`, needed only if they also use Google Ads. If you cannot tell which
+app the customer uses, ask.
 
 - **Claude Code.** The customer opens Claude Code's list of MCP servers and
-  signs in to `adcopilot`, then to `shop`, the entry Claude Code lists under
-  this plugin for the store. If the list shows `adcopilot` under another
-  AdCopilot plugin, that is the same connector, and the sign-in belongs to that
-  entry. A copy of either entry that was added by hand hides the plugin's own
-  entry: remove the copy and sign in to the plugin's entry.
+  signs in to `shop`, the entry Claude Code lists under this plugin for the
+  store, and then to `adcopilot` only if they also use Google Ads. If the list
+  shows `adcopilot` under another AdCopilot plugin, that is the same
+  connector, and the sign-in belongs to that entry. A copy of either entry
+  that was added by hand hides the plugin's own entry: remove the copy and
+  sign in to the plugin's entry.
 - **Claude on the web, Cowork and the desktop app.** Open this plugin in the
-  plugin list, then its Connectors tab, and connect `adcopilot`, then connect
-  `shop`.
+  plugin list, then its Connectors tab, and connect `shop`. Connect
+  `adcopilot` too only if they also use Google Ads.
 
 The plugin brings both connectors. Do not add either one by hand as a custom
 connector, and never offer a connector's address for that: it adds nothing and

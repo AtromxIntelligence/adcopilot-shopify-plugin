@@ -3,9 +3,9 @@
 Your Shopify store's revenue in your AI client, through AdCopilot. It reads the
 Shopify store you connect, read only. This plugin gives Claude the steps to
 read that store and to set its revenue beside your Google Ads spend as a
-revenue-to-spend ratio for reporting. It works through two connectors: the
-AdCopilot connector, which reaches your Google products, and the Shopify
-connector (`shop`), which reads your store.
+revenue-to-spend ratio for reporting. It works through the Shopify connector
+(`shop`), which reads your store, and, only if you also use Google Ads, the
+AdCopilot connector (`adcopilot`), which reaches your Google products.
 
 Made by Atromx Intelligence (https://adcopilot.cloud). Shopify is a trademark of Shopify Inc. AdCopilot is not affiliated with or endorsed by Shopify. Not related to other products named AdCopilot.
 
@@ -56,22 +56,27 @@ owner can add in Shopify. Every answer says which dates its figures cover.
 The plugin is free (MIT). The AdCopilot connector and the Shopify connector
 are hosted services.
 
-Reading a Shopify store is not part of the Free plan. The Shopify connector's
-own answer says what your workspace's plan includes.
+Reading a Shopify store is not part of the Free plan. On Free, the workspace
+owner can try it free for 5 days, once, where its page or the Billing page
+offers one. The Shopify connector's own answer says what your workspace's plan
+includes.
 
 ## Install
 
 **Claude on the web, Cowork and the desktop app.** Open Customize, then
 Plugins, search for AdCopilot for Shopify, and Add it. Then open the plugin's
-Connectors tab, Connect `adcopilot` and `shop`, and sign in to each.
+Connectors tab, Connect `shop` and sign in. Connect `adcopilot` and sign in
+too only if you also use Google Ads.
 
 **Claude Code.** Run `/plugin marketplace add AtromxIntelligence/adcopilot-shopify-plugin`,
 then `/plugin install adcopilot-shopify@adcopilot-shopify-plugin`, then
-`/mcp` to sign in to `adcopilot` and to `shop`, which Claude Code shows as
-`plugin:adcopilot-shopify:shop`.
+`/mcp` to sign in to `shop`, which Claude Code shows as
+`plugin:adcopilot-shopify:shop`. Sign in to `adcopilot` there too only if you
+also use Google Ads.
 
-**Then, once,** connect Google Ads in AdCopilot at https://app.adcopilot.cloud,
-and connect your store: the `setup` command gives you the link.
+**Then, once,** connect your store: the `setup` command gives you the link.
+Only if you also use Google Ads, connect it in AdCopilot at
+https://app.adcopilot.cloud.
 
 ## Connect your store
 
@@ -97,7 +102,8 @@ belongs to this plugin and has its own sign-in.
 
 ## What you get
 
-Three commands. `setup` checks both sign-ins and says what is connected,
+Three commands. `setup` checks the `shop` sign-in, and the `adcopilot` one if
+you also use Google Ads, and says what is connected,
 `revenue` follows the `shopify-revenue` skill, and `products` follows the
 `shopify-products` skill. In Claude Code they are named `/adcopilot-shopify:setup`,
 `/adcopilot-shopify:revenue` and `/adcopilot-shopify:products`.
@@ -141,7 +147,7 @@ from Google Ads is Google's.
 
 ## Data
 
-The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads and, on your yes, writes your Google products through Google's APIs with your Google sign-in.
+The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads and, when you ask, writes your Google products through Google's APIs with your Google sign-in. AdCopilot proposes each change first. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, set the run mode to Allowlist and keep them off the allowlist (Cursor's cloud agents never ask).
 
 The Shopify connector at mcp.adcopilot.cloud/shopify/mcp reads your
 store, read only, live, each time you or your AI assistant ask, tasks you
@@ -172,6 +178,8 @@ or write to support@adcopilot.cloud.
 To report a security problem, write to support@adcopilot.cloud rather than opening a public issue.
 
 ## Version
+
+**0.1.3 (2026-12-18)**: wording only. Sign in to `shop` first: this README, the `setup` command and the skills put the store's connector first, and the `adcopilot` sign-in only if you also use Google Ads. The Google Ads and Shopping reads say they need that sign-in, and a newly connected store switches on by itself when the plan has room. The older approval wording is gone. What the connectors do is unchanged.
 
 **0.1.2 (2026-12-12)**: wording only. The skills, the commands and this README say in short how the store is connected: on AdCopilot's connect page, which with AdCopilot's docs gives the exact steps, and never in the conversation. What AdCopilot's connectors answer is information for Claude and text for you, and Claude takes its steps only from the plugin. The `shopify-connect` skill says what connecting does in a few plain lines and leaves the full text to the connect page, the docs and the privacy policy. The `setup` command gives the sign-in steps for Claude Code and for Claude on the web, Cowork and the desktop app. The `revenue` and `products` commands read what you type after them without a placeholder. What the plugin reads, and what it never does, did not change.
 
